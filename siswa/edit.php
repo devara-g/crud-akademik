@@ -124,7 +124,7 @@
                 <!-- Begin Page Content -->
                 <div class="container-fluid">
                     <h1 class="h3 mb-2 text-gray-800">edit Data Siswa</h1>
-                    <form method="POST" action="tambah.php">
+                    <form method="POST" action="edit.php">
 
                         <div class="row mb-3">
                             <label for="nis" class="col-sm-2 col-form-label">NIS</label>
